@@ -1,16 +1,5 @@
-# Definition
+# Frozen definition
 
-> ConvoLO AI CouncilCLAW is a personal two-phone AI operating environment
-> being built for a single founder/operator. ConvoLO is the Conversational
-> (CoPilot) Operation Native Voice Orchestrator and primary human interface.
-> CouncilCLAW coordinates the AI services available to the user. Make provides
-> workflow automation between supported services. Grok Bot is the initial Grok
-> agent identity used for automated Grok work. Grok Build performs
-> software-engineering work. VoiceCLAW provides the controlled
-> telephone-assistant functionality being developed from the OsmO behavioral
-> reference. LibreChat provides the open-source conversational application
-> foundation/reference. PhoneCLAW provides the Android device-control path.
-> The initial physical deployment consists of the user's Alpha and Beta
-> Android phones.
+> ConvoLO AI CouncilCLAW is a personal conversational AI operating environment designed initially for one owner and two controlled Android phones, Alpha and Beta. ConvoLO is the human-facing text and native-voice operating interface. CouncilCLAW is the system's selective multi-model intelligence capability. LibreChat provides existing open-source conversational application infrastructure used where appropriate. Grok is used through its actual available features: Grok Automations, Grok Bot, Grok Build, and Grok Voice. Make is the default cross-service cloud/SaaS workflow automation platform. Automate remains the Android-local automation application. Termux, Termux:API, Shizuku, ClosePaw, and verified Android capabilities provide local execution where required. n8n remains available but is not duplicated with Make without a demonstrated requirement. OsmO may be used directly while also serving as a behavioral reference for the separately planned VoiceCLAW telephone capability.
 
-PlatFormula.One is excluded from this implementation specification.
+PlatFormula.One is not a dependency of this personal proof.
