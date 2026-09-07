@@ -1,0 +1,15 @@
+{
+  "id": "personal.phone.alpha_to_beta_inject",
+  "family": "phone",
+  "title": "Alpha request to work to Beta inject to capture to Alpha report",
+  "trigger": "convolo.webhook",
+  "idempotency": "required",
+  "steps": [
+    {"id": "grok_bot.prepare", "product": "Grok Bot", "op": "prepare_payload"},
+    {"id": "alpha.handoff", "product": "PhoneCLAW", "device": "alpha", "op": "transfer"},
+    {"id": "beta.inject", "product": "PhoneCLAW", "device": "beta", "op": "open_app_insert_execute"},
+    {"id": "beta.capture", "product": "PhoneCLAW", "device": "beta", "op": "capture_result"},
+    {"id": "alpha.receive", "product": "PhoneCLAW", "device": "alpha", "op": "receive_result"}
+  ],
+  "on_failure": "report_not_complete"
+}

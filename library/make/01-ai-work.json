@@ -1,0 +1,13 @@
+{
+  "id": "personal.ai.chain_review",
+  "family": "ai",
+  "title": "Task to Grok Bot to review to synthesis",
+  "trigger": "convolo.webhook",
+  "idempotency": "required",
+  "steps": [
+    {"id": "grok_bot.work", "product": "Grok Bot", "op": "complete_task"},
+    {"id": "review.critique", "product": "available_review_model", "op": "critique", "input_from": "grok_bot.work"},
+    {"id": "grok_bot.synthesize", "product": "Grok Bot", "op": "synthesize", "input_from": ["grok_bot.work", "review.critique"]}
+  ],
+  "on_failure": "report_not_complete"
+}

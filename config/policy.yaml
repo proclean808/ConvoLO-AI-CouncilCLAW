@@ -1,0 +1,28 @@
+default_effect: deny
+credentials:
+  never_log: true
+  never_prompt: true
+  env_only: true
+
+destructive:
+  require_owner_approval: true
+  examples:
+    - send
+    - delete
+    - install
+    - expose
+    - transfer_money
+    - factory_reset
+
+uncertain_mutations:
+  blind_retry: false
+  require_idempotency_key: true
+  reuse_prior_evidence_if_same_key: true
+
+completion:
+  requires_evidence: true
+  invented_success: false
+
+recovery:
+  persist_every_step: true
+  resume_from_last_incomplete: true
